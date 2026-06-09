@@ -6,7 +6,7 @@ metadata:
     tier: frontend
     app: nginx
 spec:
-  replicas: 9
+  replicas: 12
   selector:
     matchLabels:
       tier: frontend
